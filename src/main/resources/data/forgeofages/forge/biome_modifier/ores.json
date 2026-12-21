@@ -1,0 +1,11 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": [
+  "forgeofages:tin",
+  "forgeofages:silver",
+  "forgeofages:ruby",
+  "forgeofages:mythril"
+ ],
+ "step": "underground_ores"
+}

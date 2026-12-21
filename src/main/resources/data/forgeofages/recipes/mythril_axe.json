@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": {
+  "item": "forgeofages:upgrade_plate"
+ },
+ "base": {
+  "item": "minecraft:diamond_axe"
+ },
+ "addition": {
+  "item": "forgeofages:mythril_ingot"
+ },
+ "result": {
+  "item": "forgeofages:mythril_axe"
+ }
+}
