@@ -36,6 +36,9 @@ public class ForgeOfAges {
             ITEMS.register(p + "shovel", () -> new ShovelItem(t, 1.5F, t.speedMod(-3.0F), new Item.Properties()));
             ITEMS.register(p + "hoe", () -> new HoeItem(t, -(int) t.getAttackDamageBonus(), t.speedMod(-1.0F), new Item.Properties()));
         }
+        for (ModArmor m : ModArmor.values())
+            for (ArmorItem.Type t : ArmorItem.Type.values())
+                ITEMS.register(m.id() + "_" + t.getName(), () -> new ArmorItem(m, t, new Item.Properties()));
         TABS.register("main", () -> CreativeModeTab.builder()
                 .title(Component.translatable("itemGroup." + ID))
                 .icon(() -> new ItemStack(ITEMS.getEntries().iterator().next().get()))
