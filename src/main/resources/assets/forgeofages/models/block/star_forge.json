@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/orientable_with_bottom",
+ "textures": {
+  "top": "forgeofages:block/star_forge_top",
+  "bottom": "forgeofages:block/star_forge_bottom",
+  "side": "forgeofages:block/star_forge_side",
+  "front": "forgeofages:block/star_forge_front"
+ }
+}

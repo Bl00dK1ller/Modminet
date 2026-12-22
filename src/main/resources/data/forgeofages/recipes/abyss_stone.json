@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "forgeofages:waste_rock"
+  },
+  {
+   "item": "forgeofages:waste_rock"
+  },
+  {
+   "item": "forgeofages:waste_rock"
+  },
+  {
+   "item": "forgeofages:waste_rock"
+  },
+  {
+   "item": "minecraft:netherite_scrap"
+  }
+ ],
+ "result": {
+  "item": "forgeofages:abyss_stone",
+  "count": 4
+ }
+}

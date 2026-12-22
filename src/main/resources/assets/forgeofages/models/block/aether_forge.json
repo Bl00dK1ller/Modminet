@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/orientable_with_bottom",
+ "textures": {
+  "top": "forgeofages:block/aether_forge_top",
+  "bottom": "forgeofages:block/aether_forge_bottom",
+  "side": "forgeofages:block/aether_forge_side",
+  "front": "forgeofages:block/aether_forge_front"
+ }
+}

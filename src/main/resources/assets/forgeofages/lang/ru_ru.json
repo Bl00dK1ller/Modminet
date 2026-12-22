@@ -79,5 +79,20 @@
  "item.forgeofages.mythril_helmet": "Мифриловый шлем",
  "item.forgeofages.mythril_chestplate": "Мифриловый нагрудник",
  "item.forgeofages.mythril_leggings": "Мифриловые поножи",
- "item.forgeofages.mythril_boots": "Мифриловые ботинки"
+ "item.forgeofages.mythril_boots": "Мифриловые ботинки",
+ "item.forgeofages.star_dust": "Звёздная пыль",
+ "item.forgeofages.star_fragment": "Осколок звезды",
+ "item.forgeofages.star_heart": "Сердце звезды",
+ "item.forgeofages.aetherium_ingot": "Этериевый слиток",
+ "item.forgeofages.tempered_aetherium": "Закалённый этерий",
+ "item.forgeofages.aetherium_core": "Этериевое ядро",
+ "item.forgeofages.slag": "Шлак",
+ "block.forgeofages.star_obsidian": "Звёздный обсидиан",
+ "block.forgeofages.waste_rock": "Пустая порода",
+ "block.forgeofages.abyss_stone": "Бездонный камень",
+ "block.forgeofages.star_bricks": "Звёздный кирпич",
+ "block.forgeofages.star_lantern": "Звёздный фонарь",
+ "block.forgeofages.blast_furnace_2": "Доменная печь 2.0",
+ "block.forgeofages.star_forge": "Звёздная кузня",
+ "block.forgeofages.aether_forge": "Этериевая кузня"
 }

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BDB",
+  "DFD",
+  "BDB"
+ ],
+ "key": {
+  "B": {
+   "item": "forgeofages:star_bricks"
+  },
+  "D": {
+   "item": "forgeofages:star_dust"
+  },
+  "F": {
+   "item": "forgeofages:star_fragment"
+  }
+ },
+ "result": {
+  "item": "forgeofages:star_lantern",
+  "count": 1
+ }
+}

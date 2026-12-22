@@ -79,5 +79,20 @@
  "item.forgeofages.mythril_helmet": "Mythril Helmet",
  "item.forgeofages.mythril_chestplate": "Mythril Chestplate",
  "item.forgeofages.mythril_leggings": "Mythril Leggings",
- "item.forgeofages.mythril_boots": "Mythril Boots"
+ "item.forgeofages.mythril_boots": "Mythril Boots",
+ "item.forgeofages.star_dust": "Star Dust",
+ "item.forgeofages.star_fragment": "Star Fragment",
+ "item.forgeofages.star_heart": "Star Heart",
+ "item.forgeofages.aetherium_ingot": "Aetherium Ingot",
+ "item.forgeofages.tempered_aetherium": "Tempered Aetherium",
+ "item.forgeofages.aetherium_core": "Aetherium Core",
+ "item.forgeofages.slag": "Slag",
+ "block.forgeofages.star_obsidian": "Star Obsidian",
+ "block.forgeofages.waste_rock": "Waste Rock",
+ "block.forgeofages.abyss_stone": "Abyss Stone",
+ "block.forgeofages.star_bricks": "Star Bricks",
+ "block.forgeofages.star_lantern": "Star Lantern",
+ "block.forgeofages.blast_furnace_2": "Blast Furnace 2",
+ "block.forgeofages.star_forge": "Star Forge",
+ "block.forgeofages.aether_forge": "Aether Forge"
 }

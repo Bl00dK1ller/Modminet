@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "OSO",
+  "SBS",
+  "OSO"
+ ],
+ "key": {
+  "O": {
+   "item": "forgeofages:star_obsidian"
+  },
+  "S": {
+   "item": "forgeofages:mythril_ingot"
+  },
+  "B": {
+   "item": "forgeofages:blast_furnace_2"
+  }
+ },
+ "result": {
+  "item": "forgeofages:star_forge",
+  "count": 1
+ }
+}

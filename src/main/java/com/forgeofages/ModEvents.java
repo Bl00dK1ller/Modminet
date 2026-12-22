@@ -36,6 +36,7 @@ public class ModEvents {
         var key = ForgeRegistries.BLOCKS.getKey(b);
         if (key == null || !key.getNamespace().equals(ForgeOfAges.ID)) return -1;
         String n = key.getPath();
+        if (n.contains("star_obsidian") || n.contains("abyss_stone")) return 7;
         if (n.contains("tin")) return 2;
         if (n.contains("silver") || n.contains("ruby")) return 4;
         if (n.contains("mythril")) return 6;

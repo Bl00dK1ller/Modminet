@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MMM",
+  "NBN",
+  "SSS"
+ ],
+ "key": {
+  "M": {
+   "item": "forgeofages:mythril_ingot"
+  },
+  "N": {
+   "item": "minecraft:netherite_ingot"
+  },
+  "B": {
+   "item": "minecraft:blast_furnace"
+  },
+  "S": {
+   "item": "forgeofages:steel_ingot"
+  }
+ },
+ "result": {
+  "item": "forgeofages:blast_furnace_2",
+  "count": 1
+ }
+}

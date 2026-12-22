@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/orientable_with_bottom",
+ "textures": {
+  "top": "forgeofages:block/blast_furnace_2_top",
+  "bottom": "forgeofages:block/blast_furnace_2_top",
+  "side": "forgeofages:block/blast_furnace_2_side",
+  "front": "forgeofages:block/blast_furnace_2_front"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "O O",
+  "TBT",
+  "SSS"
+ ],
+ "key": {
+  "O": {
+   "item": "forgeofages:star_obsidian"
+  },
+  "T": {
+   "item": "forgeofages:tempered_aetherium"
+  },
+  "B": {
+   "item": "forgeofages:star_forge"
+  },
+  "S": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "item": "forgeofages:aether_forge",
+  "count": 1
+ }
+}

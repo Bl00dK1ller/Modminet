@@ -11,6 +11,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.*;
+import java.util.function.Supplier;
 
 @Mod(ForgeOfAges.ID)
 public class ForgeOfAges {
@@ -20,7 +21,7 @@ public class ForgeOfAges {
     static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
 
     public ForgeOfAges() {
-        for (String n : new String[]{"raw_tin","tin_ingot","raw_silver","silver_ingot","ruby","raw_mythril","mythril_ingot","bronze_ingot","raw_steel","steel_ingot","upgrade_plate"})
+        for (String n : new String[]{"raw_tin","tin_ingot","raw_silver","silver_ingot","ruby","raw_mythril","mythril_ingot","bronze_ingot","raw_steel","steel_ingot","upgrade_plate","star_dust","star_fragment","star_heart","aetherium_ingot","tempered_aetherium","aetherium_core","slag"})
             ITEMS.register(n, () -> new Item(new Item.Properties()));
         for (String n : new String[]{"tin_ore","silver_ore","deepslate_silver_ore","ruby_ore","deepslate_ruby_ore","deepslate_mythril_ore"}) {
             RegistryObject<Block> b = BLOCKS.register(n, () -> new DropExperienceBlock(BlockBehaviour.Properties.copy(
@@ -39,14 +40,25 @@ public class ForgeOfAges {
         for (ModArmor m : ModArmor.values())
             for (ArmorItem.Type t : ArmorItem.Type.values())
                 ITEMS.register(m.id() + "_" + t.getName(), () -> new ArmorItem(m, t, new Item.Properties()));
+        reg("star_obsidian", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN)));
+        reg("waste_rock", () -> new Block(BlockBehaviour.Properties.copy(Blocks.DEEPSLATE)));
+        reg("abyss_stone", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN)));
+        reg("star_bricks", () -> new Block(BlockBehaviour.Properties.copy(Blocks.DEEPSLATE_BRICKS)));
+        reg("star_lantern", () -> new Block(BlockBehaviour.Properties.copy(Blocks.GLOWSTONE).lightLevel(s -> 15)));
         TABS.register("main", () -> CreativeModeTab.builder()
                 .title(Component.translatable("itemGroup." + ID))
                 .icon(() -> new ItemStack(ITEMS.getEntries().iterator().next().get()))
                 .displayItems((params, out) -> ITEMS.getEntries().forEach(i -> out.accept(i.get())))
                 .build());
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+        ModStations.register(bus);
         BLOCKS.register(bus);
         ITEMS.register(bus);
         TABS.register(bus);
+    }
+
+    private static void reg(String n, Supplier<Block> sup) {
+        RegistryObject<Block> b = BLOCKS.register(n, sup);
+        ITEMS.register(n, () -> new BlockItem(b.get(), new Item.Properties()));
     }
 }
