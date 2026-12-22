@@ -28,7 +28,7 @@ public class ModStations {
 
     private static RegistryObject<Block> station(String name, StationType type) {
         RegistryObject<Block> b = ForgeOfAges.BLOCKS.register(name,
-                () -> new StationBlock(type, BlockBehaviour.Properties.copy(Blocks.BLAST_FURNACE)));
+                () -> new StationBlock(type, BlockBehaviour.Properties.copy(Blocks.BLAST_FURNACE).lightLevel(state -> 0)));
         ForgeOfAges.ITEMS.register(name, () -> new BlockItem(b.get(), new Item.Properties()));
         return b;
     }
