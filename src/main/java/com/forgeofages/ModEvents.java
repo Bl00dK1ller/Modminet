@@ -31,7 +31,8 @@ public class ModEvents {
     }
 
     private static int required(Block b) {
-        if (b == Blocks.DIAMOND_ORE || b == Blocks.DEEPSLATE_DIAMOND_ORE) return 4;
+        if (b == Blocks.IRON_ORE || b == Blocks.DEEPSLATE_IRON_ORE) return 2;
+        if (b == Blocks.DIAMOND_ORE || b == Blocks.DEEPSLATE_DIAMOND_ORE) return 5;
         var key = ForgeRegistries.BLOCKS.getKey(b);
         if (key == null || !key.getNamespace().equals(ForgeOfAges.ID)) return -1;
         String n = key.getPath();
