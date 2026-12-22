@@ -1,6 +1,8 @@
 package com.forgeofages;
 
 import net.minecraft.core.registries.Registries;
+import net.minecraft.util.valueproviders.ConstantInt;
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.*;
@@ -22,7 +24,8 @@ public class ForgeOfAges {
             ITEMS.register(n, () -> new Item(new Item.Properties()));
         for (String n : new String[]{"tin_ore","silver_ore","deepslate_silver_ore","ruby_ore","deepslate_ruby_ore","deepslate_mythril_ore"}) {
             RegistryObject<Block> b = BLOCKS.register(n, () -> new DropExperienceBlock(BlockBehaviour.Properties.copy(
-                    n.startsWith("deepslate") ? Blocks.DEEPSLATE_IRON_ORE : Blocks.IRON_ORE)));
+                    n.startsWith("deepslate") ? Blocks.DEEPSLATE_IRON_ORE : Blocks.IRON_ORE),
+                    n.contains("ruby") ? UniformInt.of(3, 7) : ConstantInt.of(0)));
             ITEMS.register(n, () -> new BlockItem(b.get(), new Item.Properties()));
         }
         for (ModTier t : ModTier.values()) {

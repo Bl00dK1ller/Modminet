@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": {
+  "item": "forgeofages:deepslate_silver_ore"
+ },
+ "result": "forgeofages:silver_ingot",
+ "experience": 1.0,
+ "cookingtime": 200
+}
