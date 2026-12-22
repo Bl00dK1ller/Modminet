@@ -31,16 +31,16 @@ public class ForgeOfAges {
         }
         for (ModTier t : ModTier.values()) {
             String p = t.id() + "_";
-            ITEMS.register(p + "sword", () -> new SwordItem(t, 3, t.speedMod(-2.4F), new Item.Properties()));
-            ITEMS.register(p + "pickaxe", () -> new PickaxeItem(t, 1, t.speedMod(-2.8F), new Item.Properties()));
-            ITEMS.register(p + "axe", () -> new AxeItem(t, 6.0F, t.speedMod(-3.1F), new Item.Properties()));
-            ITEMS.register(p + "shovel", () -> new ShovelItem(t, 1.5F, t.speedMod(-3.0F), new Item.Properties()));
-            ITEMS.register(p + "hoe", () -> new HoeItem(t, -(int) t.getAttackDamageBonus(), t.speedMod(-1.0F), new Item.Properties()));
+            ITEMS.register(p + "sword", () -> new SwordItem(t, 3, t.speedMod(-2.4F), props(t.gate >= 8)));
+            ITEMS.register(p + "pickaxe", () -> new PickaxeItem(t, 1, t.speedMod(-2.8F), props(t.gate >= 8)));
+            ITEMS.register(p + "axe", () -> new AxeItem(t, t.gate >= 8 ? 5.0F : 6.0F, t.speedMod(-3.1F), props(t.gate >= 8)));
+            ITEMS.register(p + "shovel", () -> new ShovelItem(t, 1.5F, t.speedMod(-3.0F), props(t.gate >= 8)));
+            ITEMS.register(p + "hoe", () -> new HoeItem(t, -(int) t.getAttackDamageBonus(), t.speedMod(-1.0F), props(t.gate >= 8)));
         }
         for (ModArmor m : ModArmor.values())
             for (ArmorItem.Type t : ArmorItem.Type.values())
-                ITEMS.register(m.id() + "_" + t.getName(), () -> new ArmorItem(m, t, new Item.Properties()));
-        reg("star_obsidian", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN)));
+                ITEMS.register(m.id() + "_" + t.getName(), () -> new ArmorItem(m, t, props(m.ordinal() >= ModArmor.AETHERIUM.ordinal())));
+        reg("star_obsidian", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN).strength(75.0F, 1800.0F)));
         reg("waste_rock", () -> new Block(BlockBehaviour.Properties.copy(Blocks.DEEPSLATE)));
         reg("abyss_stone", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN)));
         reg("star_bricks", () -> new Block(BlockBehaviour.Properties.copy(Blocks.DEEPSLATE_BRICKS)));
@@ -60,5 +60,10 @@ public class ForgeOfAges {
     private static void reg(String n, Supplier<Block> sup) {
         RegistryObject<Block> b = BLOCKS.register(n, sup);
         ITEMS.register(n, () -> new BlockItem(b.get(), new Item.Properties()));
+    }
+
+    private static Item.Properties props(boolean fireproof) {
+        Item.Properties p = new Item.Properties();
+        return fireproof ? p.fireResistant() : p;
     }
 }

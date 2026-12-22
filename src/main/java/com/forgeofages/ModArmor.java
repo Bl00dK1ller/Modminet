@@ -19,7 +19,9 @@ public enum ModArmor implements ArmorMaterial {
     STEEL(22, new int[]{3, 7, 6, 3}, 12, 1F, "forgeofages:steel_ingot"),
     SILVER(19, new int[]{3, 6, 5, 2}, 20, 0F, "forgeofages:silver_ingot"),
     RUBY(26, new int[]{3, 7, 6, 3}, 14, 1F, "forgeofages:ruby"),
-    MYTHRIL(36, new int[]{3, 8, 6, 3}, 18, 2.5F, "forgeofages:mythril_ingot");
+    MYTHRIL(36, new int[]{3, 8, 6, 3}, 18, 2.5F, "forgeofages:mythril_ingot"),
+    AETHERIUM(56, new int[]{4, 9, 7, 4}, 22, 3F, "forgeofages:aetherium_ingot"),
+    TEMPERED_AETHERIUM(75, new int[]{4, 10, 7, 4}, 24, 3.5F, "forgeofages:tempered_aetherium");
 
     private static final int[] BASE = {11, 16, 15, 13};
     private final int mult, enchant; private final int[] defense; private final float toughness; private final String repair;
@@ -32,7 +34,7 @@ public enum ModArmor implements ArmorMaterial {
     @Override public int getDurabilityForType(ArmorItem.Type t) { return BASE[t.ordinal()] * mult; }
     @Override public int getDefenseForType(ArmorItem.Type t) { return defense[t.ordinal()]; }
     @Override public int getEnchantmentValue() { return enchant; }
-    @Override public SoundEvent getEquipSound() { return this == FLINT ? SoundEvents.ARMOR_EQUIP_LEATHER : SoundEvents.ARMOR_EQUIP_IRON; }
+    @Override public SoundEvent getEquipSound() { return this == FLINT ? SoundEvents.ARMOR_EQUIP_LEATHER : (ordinal() >= AETHERIUM.ordinal() ? SoundEvents.ARMOR_EQUIP_NETHERITE : SoundEvents.ARMOR_EQUIP_IRON); }
     @Override public Ingredient getRepairIngredient() {
         Item item = ForgeRegistries.ITEMS.getValue(new ResourceLocation(repair));
         return Ingredient.of(item == null ? Items.AIR : item);
