@@ -84,6 +84,14 @@ public final class StationRecipes {
         return used;
     }
 
+    /** Рецепт можно показывать в JEI, если все его предметы существуют. */
+    public static boolean valid(Recipe r) {
+        if (stack(r.out()).isEmpty()) return false;
+        if (r.out2() != null && stack(r.out2()).isEmpty()) return false;
+        for (In in : r.in()) if (item(in.id()) == Items.AIR) return false;
+        return true;
+    }
+
     public static Recipe find(StationType type, ItemStackHandler h) {
         for (Recipe r : ALL)
             if (r.st() == type && assign(r, h) != null) return r;
