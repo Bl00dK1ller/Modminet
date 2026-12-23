@@ -23,6 +23,10 @@ public final class StationRecipes {
         ALL.add(new Recipe(StationType.BLAST,
                 List.of(in("forgeofages:star_heart", 1), in("minecraft:netherite_ingot", 1), in("forgeofages:mythril_ingot", 1)),
                 "forgeofages:aetherium_ingot", "forgeofages:slag", 200, false));
+        // Звёздная кузня: звезда Иссушителя + пыль -> 3 сердца звезды
+        ALL.add(new Recipe(StationType.STAR,
+                List.of(in("minecraft:nether_star", 1), in("forgeofages:star_dust", 2)),
+                "forgeofages:star_heart*3", null, 200, false));
         // Звёздная кузня: закалка слитка
         ALL.add(new Recipe(StationType.STAR,
                 List.of(in("forgeofages:aetherium_ingot", 1), in("forgeofages:slag", 1), in("minecraft:netherite_scrap", 1)),
@@ -46,6 +50,14 @@ public final class StationRecipes {
         }
     }
 
+    /** Стопка результата из строки вида "id" или "id*количество". */
+    public static ItemStack stack(String spec) {
+        String[] parts = spec.split("\\*");
+        int count = parts.length > 1 ? Integer.parseInt(parts[1]) : 1;
+        Item it = item(parts[0]);
+        return it == Items.AIR ? ItemStack.EMPTY : new ItemStack(it, count);
+    }
+
     public static Item item(String id) {
         Item it = ForgeRegistries.ITEMS.getValue(new ResourceLocation(id));
         return it == null ? Items.AIR : it;
@@ -53,7 +65,7 @@ public final class StationRecipes {
 
     /** Возвращает слоты, из которых берётся каждый вход, или null, если рецепт не подходит. */
     public static int[] assign(Recipe r, ItemStackHandler h) {
-        if (item(r.out()) == Items.AIR) return null;
+        if (stack(r.out()).isEmpty()) return null;
         int[] used = new int[r.in().size()];
         boolean[] taken = new boolean[4];
         for (int k = 0; k < used.length; k++) {

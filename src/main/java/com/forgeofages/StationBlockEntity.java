@@ -46,7 +46,7 @@ public class StationBlockEntity extends BlockEntity implements MenuProvider {
     }
 
     private ItemStack primary(StationRecipes.Recipe r, int[] slots) {
-        ItemStack out = new ItemStack(StationRecipes.item(r.out()));
+        ItemStack out = StationRecipes.stack(r.out());
         if (r.keepNbt()) {
             CompoundTag tag = items.getStackInSlot(slots[0]).getTag();
             if (tag != null) { tag = tag.copy(); tag.remove("Damage"); out.setTag(tag); }
@@ -58,7 +58,7 @@ public class StationBlockEntity extends BlockEntity implements MenuProvider {
         int[] slots = StationRecipes.assign(r, items);
         if (slots == null) return false;
         if (!items.insertItem(4, primary(r, slots), true).isEmpty()) return false;
-        return r.out2() == null || items.insertItem(5, new ItemStack(StationRecipes.item(r.out2())), true).isEmpty();
+        return r.out2() == null || items.insertItem(5, StationRecipes.stack(r.out2()), true).isEmpty();
     }
 
     private void craft(StationRecipes.Recipe r) {
@@ -67,7 +67,7 @@ public class StationBlockEntity extends BlockEntity implements MenuProvider {
         ItemStack out = primary(r, slots);
         for (int k = 0; k < slots.length; k++) items.extractItem(slots[k], r.in().get(k).count(), false);
         items.insertItem(4, out, false);
-        if (r.out2() != null) items.insertItem(5, new ItemStack(StationRecipes.item(r.out2())), false);
+        if (r.out2() != null) items.insertItem(5, StationRecipes.stack(r.out2()), false);
     }
 
     public void dropContents(Level level, BlockPos pos) {
