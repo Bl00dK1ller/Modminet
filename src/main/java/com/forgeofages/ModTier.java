@@ -17,8 +17,8 @@ public enum ModTier implements Tier {
     SILVER(2, 5, 500, 7F, 2.0F, 20, 1.0F, "forgeofages:silver_ingot"),
     RUBY(2, 5, 900, 7.5F, 2.8F, 14, 1.05F, "forgeofages:ruby"),
     MYTHRIL(4, 7, 1900, 8.5F, 3.5F, 18, 1.0F, "forgeofages:mythril_ingot"),
-    AETHERIUM(4, 8, 2800, 10F, 6F, 22, 1.0F, "forgeofages:aetherium_ingot"),
-    TEMPERED_AETHERIUM(4, 8, 3500, 11F, 7F, 24, 1.0F, "forgeofages:tempered_aetherium");
+    AETHERIUM(4, 8, 2800, 12F, 6F, 22, 1.0F, "forgeofages:aetherium_ingot"),
+    TEMPERED_AETHERIUM(4, 8, 3500, 15F, 7F, 24, 1.0F, "forgeofages:tempered_aetherium");
 
     private final int level, uses, enchant;
     public final int gate;

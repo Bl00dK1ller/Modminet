@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " T ",
+  "TBT",
+  " H "
+ ],
+ "key": {
+  "T": {
+   "item": "forgeofages:tempered_aetherium"
+  },
+  "B": {
+   "item": "forgeofages:steel_bat"
+  },
+  "H": {
+   "item": "forgeofages:star_heart"
+  }
+ },
+ "result": {
+  "item": "forgeofages:star_bat",
+  "count": 1
+ }
+}

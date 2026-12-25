@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SBS",
+  " I ",
+  " I "
+ ],
+ "key": {
+  "S": {
+   "item": "forgeofages:steel_ingot"
+  },
+  "B": {
+   "item": "forgeofages:wooden_bat"
+  },
+  "I": {
+   "item": "minecraft:slime_ball"
+  }
+ },
+ "result": {
+  "item": "forgeofages:steel_bat",
+  "count": 1
+ }
+}

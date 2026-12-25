@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PFP",
+  "FRF",
+  "PFP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:phantom_membrane"
+  },
+  "F": {
+   "item": "minecraft:feather"
+  },
+  "R": {
+   "item": "forgeofages:ruby"
+  }
+ },
+ "result": {
+  "item": "forgeofages:wind_feather",
+  "count": 1
+ }
+}

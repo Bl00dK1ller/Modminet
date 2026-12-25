@@ -112,5 +112,10 @@
  "item.forgeofages.tempered_aetherium_helmet": "Закалённый этериевый шлем",
  "item.forgeofages.tempered_aetherium_chestplate": "Закалённый этериевый нагрудник",
  "item.forgeofages.tempered_aetherium_leggings": "Закалённые этериевые поножи",
- "item.forgeofages.tempered_aetherium_boots": "Закалённые этериевые ботинки"
+ "item.forgeofages.tempered_aetherium_boots": "Закалённые этериевые ботинки",
+ "item.forgeofages.wooden_bat": "Деревянная бита",
+ "item.forgeofages.steel_bat": "Стальная бита",
+ "item.forgeofages.star_bat": "Звёздная бита",
+ "item.forgeofages.sticky_paw": "Липкая лапа",
+ "item.forgeofages.wind_feather": "Перо ветра"
 }

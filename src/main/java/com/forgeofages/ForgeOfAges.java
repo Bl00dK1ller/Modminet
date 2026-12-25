@@ -40,6 +40,11 @@ public class ForgeOfAges {
         for (ModArmor m : ModArmor.values())
             for (ArmorItem.Type t : ArmorItem.Type.values())
                 ITEMS.register(m.id() + "_" + t.getName(), () -> new ArmorItem(m, t, props(m.ordinal() >= ModArmor.AETHERIUM.ordinal())));
+        ITEMS.register("wooden_bat", () -> new BatItem(new Item.Properties().durability(180), 1.0, -3.2, 1.6F, 6));
+        ITEMS.register("steel_bat", () -> new BatItem(new Item.Properties().durability(600), 1.0, -3.2, 2.4F, 9));
+        ITEMS.register("star_bat", () -> new BatItem(new Item.Properties().durability(1800).fireResistant(), 2.0, -3.0, 3.4F, 12));
+        ITEMS.register("sticky_paw", () -> new StickyPawItem(new Item.Properties().durability(250)));
+        ITEMS.register("wind_feather", () -> new Item(new Item.Properties().stacksTo(1)));
         reg("star_obsidian", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN).strength(75.0F, 1800.0F)));
         reg("waste_rock", () -> new Block(BlockBehaviour.Properties.copy(Blocks.DEEPSLATE)));
         reg("abyss_stone", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN)));
