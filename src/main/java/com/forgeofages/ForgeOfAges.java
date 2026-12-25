@@ -45,6 +45,17 @@ public class ForgeOfAges {
         ITEMS.register("star_bat", () -> new BatItem(new Item.Properties().durability(1800).fireResistant(), 2.0, -3.0, 3.4F, 12));
         ITEMS.register("sticky_paw", () -> new StickyPawItem(new Item.Properties().durability(250)));
         ITEMS.register("wind_feather", () -> new Item(new Item.Properties().stacksTo(1)));
+        reg("sky_ore", () -> new DropExperienceBlock(BlockBehaviour.Properties.copy(Blocks.IRON_ORE), net.minecraft.util.valueproviders.UniformInt.of(1, 3)));
+        ITEMS.register("island_compass", () -> new IslandCompassItem(new Item.Properties().stacksTo(1)));
+        ITEMS.register("star_apple", () -> new Item(new Item.Properties().food(new net.minecraft.world.food.FoodProperties.Builder()
+                .nutrition(4).saturationMod(1.2F).alwaysEat()
+                .effect(() -> new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.NIGHT_VISION, 6000), 1.0F)
+                .effect(() -> new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.SLOW_FALLING, 2400), 1.0F).build())));
+        ITEMS.register("star_bread", () -> new Item(new Item.Properties().food(new net.minecraft.world.food.FoodProperties.Builder()
+                .nutrition(8).saturationMod(1.0F)
+                .effect(() -> new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.SLOW_FALLING, 4800), 1.0F)
+                .effect(() -> new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.JUMP, 4800), 1.0F).build())));
+        ITEMS.register("star_charge", () -> new Item(new Item.Properties()));
         reg("star_obsidian", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN).strength(75.0F, 1800.0F)));
         reg("waste_rock", () -> new Block(BlockBehaviour.Properties.copy(Blocks.DEEPSLATE)));
         reg("abyss_stone", () -> new Block(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN)));
@@ -57,6 +68,8 @@ public class ForgeOfAges {
                 .build());
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         ModStations.register(bus);
+        ModPaintings.register(bus);
+        ModWorldgen.register(bus);
         BLOCKS.register(bus);
         ITEMS.register(bus);
         TABS.register(bus);
