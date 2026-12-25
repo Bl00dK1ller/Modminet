@@ -1,0 +1,35 @@
+{
+ "parent": "forgeofages:story/star_heart",
+ "display": {
+  "icon": {
+   "item": "forgeofages:aetherium_ingot"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.aetherium.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.aetherium.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:aetherium_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 50
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "parent": "forgeofages:story/steel_will",
+ "display": {
+  "icon": {
+   "item": "forgeofages:ruby"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.ruby_find.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.ruby_find.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:ruby"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

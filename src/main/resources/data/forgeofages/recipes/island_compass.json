@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "FDF",
+  "DCD",
+  "FDF"
+ ],
+ "key": {
+  "F": {
+   "item": "minecraft:feather"
+  },
+  "D": {
+   "item": "forgeofages:star_dust"
+  },
+  "C": {
+   "item": "minecraft:compass"
+  }
+ },
+ "result": {
+  "item": "forgeofages:island_compass",
+  "count": 1
+ }
+}

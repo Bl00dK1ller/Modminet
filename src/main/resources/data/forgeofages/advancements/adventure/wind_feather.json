@@ -1,0 +1,32 @@
+{
+ "parent": "forgeofages:adventure/sky_find",
+ "display": {
+  "icon": {
+   "item": "forgeofages:wind_feather"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.wind_feather.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.wind_feather.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:wind_feather"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

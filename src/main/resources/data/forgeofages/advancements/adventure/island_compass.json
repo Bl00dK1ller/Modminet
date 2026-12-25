@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "item": "forgeofages:island_compass"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.island_compass.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.island_compass.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:island_compass"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " P ",
+  "DFD",
+  "WWW"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:painting"
+  },
+  "D": {
+   "tag": "forge:dyes"
+  },
+  "F": {
+   "item": "minecraft:item_frame"
+  },
+  "W": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "item": "forgeofages:painting_table",
+  "count": 1
+ }
+}

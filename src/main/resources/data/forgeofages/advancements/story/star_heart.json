@@ -1,0 +1,32 @@
+{
+ "parent": "forgeofages:story/star_dust",
+ "display": {
+  "icon": {
+   "item": "forgeofages:star_heart"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.star_heart.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.star_heart.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:star_heart"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

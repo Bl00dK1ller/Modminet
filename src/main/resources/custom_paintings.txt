@@ -1,0 +1,5 @@
+# Свои картины: имя ширина высота (в блоках).
+# Файл с картинкой должен лежать в assets/forgeofages/textures/painting/имя.png
+slay_king 4 4
+space_diamond 3 4
+round_boy 2 2

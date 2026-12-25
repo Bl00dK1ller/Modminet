@@ -1,0 +1,35 @@
+{
+ "parent": "forgeofages:story/aetherium",
+ "display": {
+  "icon": {
+   "item": "forgeofages:tempered_aetherium"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.tempered.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.tempered.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:tempered_aetherium"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 50
+ }
+}

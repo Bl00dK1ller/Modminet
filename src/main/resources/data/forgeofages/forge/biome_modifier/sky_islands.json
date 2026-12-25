@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": "forgeofages:sky_island",
+ "step": "surface_structures"
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "forgeofages:block/painting_table_top",
+  "bottom": "forgeofages:block/painting_table_bottom",
+  "side": "forgeofages:block/painting_table_side"
+ }
+}

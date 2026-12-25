@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:story/mine_diamond",
+ "display": {
+  "icon": {
+   "item": "forgeofages:mythril_ingot"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.mythril_vein.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.mythril_vein.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:mythril_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

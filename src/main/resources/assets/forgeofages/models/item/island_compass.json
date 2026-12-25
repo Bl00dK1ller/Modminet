@@ -1,0 +1,206 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "forgeofages:item/island_compass_00"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "forgeofages:angle": 0.0
+   },
+   "model": "forgeofages:item/island_compass_00"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.015625
+   },
+   "model": "forgeofages:item/island_compass_01"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.046875
+   },
+   "model": "forgeofages:item/island_compass_02"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.078125
+   },
+   "model": "forgeofages:item/island_compass_03"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.109375
+   },
+   "model": "forgeofages:item/island_compass_04"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.140625
+   },
+   "model": "forgeofages:item/island_compass_05"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.171875
+   },
+   "model": "forgeofages:item/island_compass_06"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.203125
+   },
+   "model": "forgeofages:item/island_compass_07"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.234375
+   },
+   "model": "forgeofages:item/island_compass_08"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.265625
+   },
+   "model": "forgeofages:item/island_compass_09"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.296875
+   },
+   "model": "forgeofages:item/island_compass_10"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.328125
+   },
+   "model": "forgeofages:item/island_compass_11"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.359375
+   },
+   "model": "forgeofages:item/island_compass_12"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.390625
+   },
+   "model": "forgeofages:item/island_compass_13"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.421875
+   },
+   "model": "forgeofages:item/island_compass_14"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.453125
+   },
+   "model": "forgeofages:item/island_compass_15"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.484375
+   },
+   "model": "forgeofages:item/island_compass_16"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.515625
+   },
+   "model": "forgeofages:item/island_compass_17"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.546875
+   },
+   "model": "forgeofages:item/island_compass_18"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.578125
+   },
+   "model": "forgeofages:item/island_compass_19"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.609375
+   },
+   "model": "forgeofages:item/island_compass_20"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.640625
+   },
+   "model": "forgeofages:item/island_compass_21"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.671875
+   },
+   "model": "forgeofages:item/island_compass_22"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.703125
+   },
+   "model": "forgeofages:item/island_compass_23"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.734375
+   },
+   "model": "forgeofages:item/island_compass_24"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.765625
+   },
+   "model": "forgeofages:item/island_compass_25"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.796875
+   },
+   "model": "forgeofages:item/island_compass_26"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.828125
+   },
+   "model": "forgeofages:item/island_compass_27"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.859375
+   },
+   "model": "forgeofages:item/island_compass_28"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.890625
+   },
+   "model": "forgeofages:item/island_compass_29"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.921875
+   },
+   "model": "forgeofages:item/island_compass_30"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.953125
+   },
+   "model": "forgeofages:item/island_compass_31"
+  },
+  {
+   "predicate": {
+    "forgeofages:angle": 0.984375
+   },
+   "model": "forgeofages:item/island_compass_00"
+  }
+ ]
+}

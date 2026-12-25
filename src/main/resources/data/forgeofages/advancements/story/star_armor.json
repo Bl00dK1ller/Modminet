@@ -1,0 +1,71 @@
+{
+ "parent": "forgeofages:story/tempered",
+ "display": {
+  "icon": {
+   "item": "forgeofages:tempered_aetherium_chestplate"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.star_armor.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.star_armor.desc"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:tempered_aetherium_helmet"
+      ]
+     }
+    ]
+   }
+  },
+  "c1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:tempered_aetherium_chestplate"
+      ]
+     }
+    ]
+   }
+  },
+  "c2": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:tempered_aetherium_leggings"
+      ]
+     }
+    ]
+   }
+  },
+  "c3": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:tempered_aetherium_boots"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 200
+ }
+}

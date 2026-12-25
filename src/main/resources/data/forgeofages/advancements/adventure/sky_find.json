@@ -1,0 +1,32 @@
+{
+ "parent": "forgeofages:adventure/island_compass",
+ "display": {
+  "icon": {
+   "item": "forgeofages:sky_ore"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.sky_find.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.sky_find.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:sky_ore"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

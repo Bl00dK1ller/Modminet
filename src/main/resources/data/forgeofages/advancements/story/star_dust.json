@@ -1,0 +1,32 @@
+{
+ "parent": "forgeofages:story/mythril_vein",
+ "display": {
+  "icon": {
+   "item": "forgeofages:star_dust"
+  },
+  "title": {
+   "translate": "advancement.forgeofages.star_dust.title"
+  },
+  "description": {
+   "translate": "advancement.forgeofages.star_dust.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forgeofages:star_dust"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

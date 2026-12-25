@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:bread"
+  },
+  {
+   "item": "forgeofages:star_dust"
+  },
+  {
+   "item": "forgeofages:star_dust"
+  }
+ ],
+ "result": {
+  "item": "forgeofages:star_bread",
+  "count": 1
+ }
+}
