@@ -3,3 +3,8 @@
 slay_king 4 4
 space_diamond 3 4
 round_boy 2 2
+storm_flag 3 3
+scout_boy 5 3
+smug_chibi 3 3
+red_baby 3 2
+selfie 2 3
